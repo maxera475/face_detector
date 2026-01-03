@@ -111,5 +111,5 @@ For each frame:
 ---
 
 ## 👤 Author
-**Daksh Yadav**  
+**Arpan Mishra**  
 Face Detection Project
